@@ -17,7 +17,7 @@ A 3 kg autonomous sumo robot with a 20 × 20 cm frame designed for competitive d
 ---
 
 ## 📚 Quick Links
-- [Setup Guide](Setup-Guide)  
+- [Setup Guide](🧰-Setup-Guide---Installation)
 - [Hardware Architecture](Hardware-Architecture)  
 - [Usage and Operation](Usage-and-Operation)  
 - [Security and Safety](Security-and-Safety)  
